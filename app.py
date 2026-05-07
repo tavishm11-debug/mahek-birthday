@@ -33,5 +33,5 @@ st.write("Best wishes on your special day.")
 # Adding a cute button
 if st.button("Click for a Surprise"):
     st.snow()
-   st.audio("taylor.mp3", format="audio/mpeg", autoplay=True)# Placeholder music
+    st.audio("taylor.mp3", format="audio/mpeg", autoplay=True)# Placeholder music
     st.success("You are the best, Mahek!")
